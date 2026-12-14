@@ -2,8 +2,9 @@ import urllib.request
 from urllib.error import HTTPError, URLError
 import pathlib as pl 
 from text_unidecode import unidecode
+import re
 
-BASE_URL = 'http://dx.doi.org/'
+BASE_URL = 'https://dx.doi.org/'
 
 
 def doi2bib(doi='10.1016/j.jhydrol.2014.04.061', skip_url=True):
@@ -17,7 +18,7 @@ def doi2bib(doi='10.1016/j.jhydrol.2014.04.061', skip_url=True):
     Returns:
         list: list of lines for bibTex entry, skipping url if skip_url is True
     """
-    url = BASE_URL + doi.lower().replace('https://doi.org','').replace(' ','')
+    url = BASE_URL + re.sub(r'^https?://(dx\.)?doi\.org/?', '', doi.strip().lower()).replace(' ', '')
     req = urllib.request.Request(url)
     req.add_header('Accept', 'application/x-bibtex')
     try:

@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "quarto-utils"
 description = "Utilities to update references in Quarto using DOIs"
-version = "1.0.0"
+version = "1.0.1"
 authors = [
   {name = "Michael Fienen", email = "mnfienen@usgs.gov"},
   {name = "Richard Erickson", email = "rerickson@usgs.gov"},
