@@ -1,9 +1,10 @@
 name: Publish to PyPI
 
-# Runs when a GitHub release is published (Releases > Draft a new release).
+# Runs when a GitHub release is published, or manually from the Actions tab.
 on:
   release:
     types: [published]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -45,4 +46,4 @@ jobs:
           name: dist
           path: dist/
 
-      - uses: pypa/gh-action-pypi-publish@aef6c9b6e301dc803e1bc9133e9ce67ae9b0906b # v1.14.3
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
