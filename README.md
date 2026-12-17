@@ -9,7 +9,7 @@ The code.usgs.gov page will be updated with major releases with active developme
 #### Repository Type:  Formal Python package
 #### Year of Origin:   2024 (original publication)
 #### Year of Version:  2024
-#### Version:          1.0.1 
+#### Version:          1.0.2 
 #### Digital Object Identifier (DOI): https://doi.org/10.5066/P1GZPONT
 #### USGS Information Product Data System (IPDS) no.: IP-158658
 
