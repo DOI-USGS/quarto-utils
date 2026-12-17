@@ -22,7 +22,8 @@ def test_getbib():
     from qtils.utils import doi2bib
     bib = '\n\t'.join(doi2bib('hTTps://doi.org/10.1038/nclimate2425'))
     refbib = unidecode(''.join([i for i in open(DATA_DIR / 'one_entry.tst', 'r').readlines()]))
-    assert refbib == bib
+    # case-insensitive: the DOI service's capitalization of fields (e.g. month) varies
+    assert refbib.lower() == bib.lower()
 
 def test_update_bib():
     from qtils.utils import update_bibfile

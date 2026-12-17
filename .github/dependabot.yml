@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Keeps SHA-pinned GitHub Actions current (Dependabot updates the pinned
+  # SHA and the trailing "# vX.Y.Z" comment together).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
